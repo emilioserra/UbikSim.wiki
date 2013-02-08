@@ -1,3 +1,6 @@
-* UbikSim to evaluate evacuation strategies: model of fire, model of building with several floors, human behaviours in emergencies.
-* Automatic environment modelling
+* UbikSim to evaluate evacuation strategies: model of fire, model of building with several floors, human 
+behaviours in emergencies
 * Framework to evaluate social choice theory in intelligent environments
+* Graphical displays more expressive using jMonkeyEngine
+* Automatic generation of the environment model from 2D maps.
+* Automacic generation of the mesh of navigation and use of pathfinder.
