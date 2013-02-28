@@ -1,5 +1,5 @@
 * UbikSim to evaluate evacuation strategies: model of fire, model of building with several floors, human 
-behaviours in emergencies
+behaviours in emergencies. See EscapeSim project: [link](https://github.com/gsi-upm/EscapeSim)
 * Framework to evaluate social choice theory in intelligent environments
 * Graphical displays more expressive using jMonkeyEngine
 * Automatic generation of the environment model from 2D maps.
