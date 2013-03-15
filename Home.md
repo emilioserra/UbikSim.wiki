@@ -3,6 +3,8 @@
 Multi-agent based simulation, MABS, permits modelers to handle different levels of representation (e.g., "individuals'' and "groups'', for instance) within an unified conceptual framework. The versatility makes MABS one of the most favorite and interesting support for the simulation of complex systems. MABS is used in more and more scientific domains : sociology, biology, physics, chemistry, ecology, economy, etc. UbikSim is the use of MABS in AmI. Specifically, complex AmI applications with a large numbers of users will be treated . The testing of the social behavior of the users groups is interesting in these applications. That is, we are interested in the macro-social perspective. Therefore, the overall aim of our research is to increase the usability of this type of complex a AmI applications. UbikSim is an infrastructure to study complex AmI applications which involve a large number of users.
 
 
+
+
 # Authors and contact
 
 * Juan A. Botía, [web](http://webs.um.es/juanbot/miwiki/doku.php)
@@ -11,9 +13,20 @@ Multi-agent based simulation, MABS, permits modelers to handle different levels 
 * Emilio Serrano, [web](http://webs.um.es/emilioserra/miwiki/doku.php)
 
 
+
+# Requisites
+
+JDK 6 (or superior) and Java 3D are required to use UbikSim.
+
+UbikSim also uses a number of third party libraries, but we have to thank specially the good work conducted by the authors of [MASON](http://cs.gmu.edu/~eclab/projects/mason/) and [SweetHome 3D](http://www.sweethome3d.com).
+
+
 # License
 
 UbikSimIDE is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+
+
 
 # Downloading, using and learning UbikSim
 
@@ -29,6 +42,31 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
     * Now you can use UbikSim as a NetBeans project (compile it, run it, etc.). Besides, the repository contains a .gitingore file to keep you from committing files which are not the source code.
     * Don’t forget to sync after making commit in your local repository
 
+# Ongoing projects
 
+* UbikSim to evaluate evacuation strategies: model of fire, model of building with several floors, human 
+behaviours in emergencies. See EscapeSim project: [link](https://github.com/gsi-upm/EscapeSim)
+* Framework to evaluate social choice theory in intelligent environments [link](https://github.com/gsi-upm/VoteSim)
+* Graphical displays more expressive using jMonkeyEngine
+* Automatic generation of the environment model from 2D maps.
+* Automacic generation of the mesh of navigation and use of pathfinder.
+
+
+# Papers using UbikSim
+
+If you use UbikSim, some papers that uses this simulator are:
+
+
+*  Testing Context-Aware Services based on Smartphones by Agent Based Social Simulation. Journal of Ambient Intelligence and Smart Environments. Pablo Campillo, Emilio Serrano and Juan A. Botía. Accepted (conditioned to satisfactory final improvements). (Impact Factor 2011, 0.630, Q3).
+*  A complex event processing approach to perceive the vehicular context. Fernando Terroso Sáenz, Mercedes Valdés-Vela, Francisco Campuzano, Juan A. Botia, Antonio F. Skarmeta-Gómez. Information Fusion, 2012 (in press).
+* Towards socio-chronobiological computational human models. Francisco Campuzano, Emilio Serrano, and Juan A. Botía. Advances in Articial Intelligence-IBERAMIA 2012, pages 392-401. Springer, 2012.
+* Chronobiology applied to the development of human behavior computational models. Francisco Campuzano, Juan A. Botía and Ana Villa. Journal of Ambient Intelligence and Smart Environments. Volume 4, Issue 4, pag. 369-389. January, 2012.
+* Multi-Agent Based Social Simulation Applied to Validation of Location Services. Jesus J. Martínez, Teresa García-Valverde, Francisco Campuzano, Pablo Campillo-Sánchez, Alberto García-Sola, Juan A. Botía.  Ambient Intelligence and Smart Environments, vol. 12. IOS Press, 2012.
+* Validating Ambient Intelligence based Ubiquitous Computing Systems by Means of Artificial Societies. Emilio Serrano and Juan Botia. Information Sciences 222 (0) (2013) 3–24. (Impact Factor 2011, 2.833, Q1). 
+* An Approach for Representing Sensor Data to Validate Alerts in Ambient Assisted Living. Andrés Muñoz, Emilio Serrano, Ana Villa, Mercedes Valdés, and Juan Antonio Botía, Sensors. 12(5):6282–6306, 2012. (Impact factor 2011, 1.739, Q1).
+* Combining the real world with simulations for a robust testing of Ambient Intelligence services. Mayte García-Valverde, Emilio Serrano, and Juan Botia. Artificial Intelligence Review Journal. (Impact Factor 2011, 1.213, Q2). 
+* Simulation of Human Behaviours for the Validation of Ambient Intelligence Services: a Methodological Approach. Mayte García-Valverde, Francisco Campuzano, Emilio Serrano, Ana Villa and Juan Botia. Journal of Ambient Intelligence and Smart Environments. Volume 4, Number 3 / 2012 (Impact Factor 2011, 0.630, Q3). 
+* Flexible Simulation of Ubiquitous Computing Environments. Francisco Campuzano, Teresa García-Valverde, Alberto García-Sola, Juan A. Botía. Advances in Intelligent and Soft Computing, vol. 92, pp 189-196. Springer, 2011.
+* Ubik: a multi-agent based simulator for ubiquitous computing applications. Emilio Serrano, Juan A. Botia, and Jose M. Cadenas. Journal of Physical Agents, 3(2), 2009. 
 
 
