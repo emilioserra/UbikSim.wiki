@@ -30,6 +30,8 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 
 # Downloading, using and learning UbikSim
 
+
+
 * A project using UbikSimIDE.jar, its javadoc and the presentation "Developing social simulations with UbikSim" can be found in: [link]( http://ants.dif.um.es/staff/emilioserra/ubiksim/UbikSimClass)
 
 * If you want to have the full source code of UbikSimIDE in the project mentioned in the point above, remove the file ./lib/UbikSimIDE.jar and add the src of the IDE available here:[updated src in GitHub](https://github.com/emilioserra/UbikSim/archive/master.zip)
@@ -41,6 +43,11 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
     * Download and include in your local folder [third party libraries, environments, configuration files and   NetBeans files] (http://ants.dif.um.es/staff/emilioserra/ubiksim/libAndEnv/UbikSimIDE.zip) 
     * Now you can use UbikSim as a NetBeans project (compile it, run it, etc.). Besides, the repository contains a .gitingore file to keep you from committing files which are not the source code.
     * Don’t forget to sync after making commit in your local repository
+
+# Manual
+
+UbikSim developers' manual is available here: [link](https://github.com/emilioserra/UbikSim/manual)
+
 
 # Ongoing projects
 
@@ -68,5 +75,4 @@ If you use UbikSim, some papers that uses this simulator are:
 * Simulation of Human Behaviours for the Validation of Ambient Intelligence Services: a Methodological Approach. Mayte García-Valverde, Francisco Campuzano, Emilio Serrano, Ana Villa and Juan Botia. Journal of Ambient Intelligence and Smart Environments. Volume 4, Number 3 / 2012 (Impact Factor 2011, 0.630, Q3). 
 * Flexible Simulation of Ubiquitous Computing Environments. Francisco Campuzano, Teresa García-Valverde, Alberto García-Sola, Juan A. Botía. Advances in Intelligent and Soft Computing, vol. 92, pp 189-196. Springer, 2011.
 * Ubik: a multi-agent based simulator for ubiquitous computing applications. Emilio Serrano, Juan A. Botia, and Jose M. Cadenas. Journal of Physical Agents, 3(2), 2009. 
-
 
