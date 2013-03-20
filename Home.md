@@ -46,7 +46,7 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 
 # Manual
 
-UbikSim developers' manual is available here: [link](https://github.com/emilioserra/UbikSim/manual)
+UbikSim developers' manual is available here: [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/manual)
 
 
 # Ongoing projects
@@ -75,4 +75,3 @@ If you use UbikSim, some papers that uses this simulator are:
 * Simulation of Human Behaviours for the Validation of Ambient Intelligence Services: a Methodological Approach. Mayte García-Valverde, Francisco Campuzano, Emilio Serrano, Ana Villa and Juan Botia. Journal of Ambient Intelligence and Smart Environments. Volume 4, Number 3 / 2012 (Impact Factor 2011, 0.630, Q3). 
 * Flexible Simulation of Ubiquitous Computing Environments. Francisco Campuzano, Teresa García-Valverde, Alberto García-Sola, Juan A. Botía. Advances in Intelligent and Soft Computing, vol. 92, pp 189-196. Springer, 2011.
 * Ubik: a multi-agent based simulator for ubiquitous computing applications. Emilio Serrano, Juan A. Botia, and Jose M. Cadenas. Journal of Physical Agents, 3(2), 2009. 
-
