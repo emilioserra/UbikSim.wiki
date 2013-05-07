@@ -75,7 +75,7 @@ Some environments designed for UbikSim can be found [here](http://ants.dif.um.es
 
 <a id="Videos"></a>
 #Videos
-* UbikSim presentation: The video shows the definition of an AmI environment, an office, by the UbikSim editor. The 3D display is automatically generated from the 2D design which is specified by the user. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.html)
+* UbikSim presentation: The video shows the definition of an AmI environment, an office, by the UbikSim editor. The 3D display is automatically generated from the 2D design which is specified by the user. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.html). You can also download it here:  [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.mp4)
 
 * House: The video shows another environment definition, a house. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/house/house.html)
 
