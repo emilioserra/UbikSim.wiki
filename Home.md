@@ -79,8 +79,6 @@ Some environments designed for UbikSim can be found [here](http://ants.dif.um.es
 
 * House: The video shows another environment definition, a house. [link](http://ants.dif.um.es/staff/emilioserra/videosUbik/house/house.html)
 
-* Presentation of UbikSim: The video shows an execution of UbikSim with 7 floors and 1,000 agents. The agents work and walk until a fire is simulated. The fire activates a sensor which activates the actuators in the whole building. Then, the agents start escaping. The video shows displays of the floors, the stairs and the deaths. The video can be also downloaded. [link](http://ants.dif.um.es/staff/emilioserra/videosUbik/presentation/index.html)
-
 * First version: The video shows an execution of the first version of UbikSim. The simulation uses 100 floors and 50,000 agents. The number of agents are selected and a couple of displays are shown. Then, a property of an agent is inspected with a chart. Finally, a couple of agents are added to the inspection. [link](http://ants.dif.um.es/staff/emilioserra/videosUbik/videoUbik1/index.html)
 
 <a id="Figures"></a>
