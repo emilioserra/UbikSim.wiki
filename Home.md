@@ -1,6 +1,17 @@
 ![logo](http://ants.dif.um.es/staff/emilioserra/ubiksim/images/logo.jpg)
 
-[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/76b6aabc42a5b05cbb5e2be61559d547 "githalytics.com")](http://githalytics.com/emilioserra/UbikSim)
+
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-40708485-1', 'github.com');
+  ga('send', 'pageview');
+
+</script>
 
 
 # Content
