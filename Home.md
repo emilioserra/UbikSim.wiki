@@ -3,13 +3,13 @@
 # Content
 1. [Presentation](#Presentation)
 1. [Authors](#Authors)
+1. [Figures](#Figures)
+1. [Videos](#Videos)
 1. [Requisites](#Requisites)
 1. [License](#License)
 1. [Downloading, using and learning UbikSim](#Downloading)
 1. [Manual](#Manual)
 1. [Environments examples](#Environmentsexamples)
-1. [Figures](#Figures)
-1. [Videos](#Videos)
 1. [Ongoing projects](#Ongoing)
 1. [Papers](#Papers)
 
@@ -28,6 +28,35 @@ Multi-agent based simulation, MABS, permits modelers to handle different levels 
 * Francisco Campuzano,
 * Pablo Campillo, [web](http://webs.um.es/pablocampillo/miwiki/doku.php)
 * Emilio Serrano, [web](http://webs.um.es/emilioserra/miwiki/doku.php)
+
+
+<a id="Figures"></a>
+#Figures
+
+* Environment editor 1, based on sweet home 3d
+![environment editor 1, based on sweet home 3d](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor0.jpg)
+
+* Environment editor 2, a 2d office
+![environment editor 2, a 2d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor1.jpg)
+
+* Environment editor 3, an equivalent 3d office
+![environment editor 3, an equivalent 3d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor2.jpg)
+
+* Another environment editor 2, a 2d office
+![another environment editor 2, a 2d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor3.jpg)
+* Another environment editor 3, an equivalent 3d office
+![another environment editor 3, an equivalent 3d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor4.jpg)
+* UbikSim previous version
+![UbikSim previous version](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/floor.JPG)
+
+
+<a id="Videos"></a>
+#Videos
+* UbikSim presentation: The video shows the definition of an AmI environment, an office, by the UbikSim editor. The 3D display is automatically generated from the 2D design which is specified by the user. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.html). You can also download it here:  [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.mp4)
+
+* House: The video shows another environment definition, a house. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/house/house.html)
+
+* First version: The video shows an execution of the first version of UbikSim. The simulation uses 100 floors and 50,000 agents. The number of agents are selected and a couple of displays are shown. Then, a property of an agent is inspected with a chart. Finally, a couple of agents are added to the inspection. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/videoUbik1/index.html)
 
 
 <a id="Requisites"></a>
@@ -75,35 +104,6 @@ UbikSim developers' manual is available here: [link](http://ants.dif.um.es/staff
 Some environments designed for UbikSim can be found [here](http://ants.dif.um.es/staff/emilioserra/ubiksim/environments/)
 
 
-
-
-<a id="Figures"></a>
-#Figures
-
-* Environment editor 1, based on sweet home 3d
-![environment editor 1, based on sweet home 3d](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor0.jpg)
-
-* Environment editor 2, a 2d office
-![environment editor 2, a 2d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor1.jpg)
-
-* Environment editor 3, an equivalent 3d office
-![environment editor 3, an equivalent 3d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor2.jpg)
-
-* Another environment editor 2, a 2d office
-![another environment editor 2, a 2d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor3.jpg)
-* Another environment editor 3, an equivalent 3d office
-![another environment editor 3, an equivalent 3d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor4.jpg)
-* UbikSim previous version
-![UbikSim previous version](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/floor.JPG)
-
-
-<a id="Videos"></a>
-#Videos
-* UbikSim presentation: The video shows the definition of an AmI environment, an office, by the UbikSim editor. The 3D display is automatically generated from the 2D design which is specified by the user. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.html). You can also download it here:  [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.mp4)
-
-* House: The video shows another environment definition, a house. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/house/house.html)
-
-* First version: The video shows an execution of the first version of UbikSim. The simulation uses 100 floors and 50,000 agents. The number of agents are selected and a couple of displays are shown. Then, a property of an agent is inspected with a chart. Finally, a couple of agents are added to the inspection. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/videoUbik1/index.html)
 
 
 <a id="Ongoing"></a>
