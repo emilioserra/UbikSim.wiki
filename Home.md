@@ -7,6 +7,7 @@
 1. [Manual](#Manual)
 1. [Environments examples](#Environmentsexamples)
 1. [Videos](#Videos)
+1. [Figures](#Figures)
 1. [Ongoing projects](#Ongoing)
 1. [Papers](#Papers)
 
@@ -82,8 +83,15 @@ Some environments designed for UbikSim can be found [here](http://ants.dif.um.es
 
 * First version: The video shows an execution of the first version of UbikSim. The simulation uses 100 floors and 50,000 agents. The number of agents are selected and a couple of displays are shown. Then, a property of an agent is inspected with a chart. Finally, a couple of agents are added to the inspection. [link](http://ants.dif.um.es/staff/emilioserra/videosUbik/videoUbik1/index.html)
 
+<a id="Figures"></a>
+#Figures
+![environment editor 1, based on sweet home 3d](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor%20(0).jpg)
 
+![environment editor 2, a 2d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor%20(1).jpg)
 
+![environment editor 3, an equivalent 3d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor%20(2).jpg)
+
+![UbikSim previous version](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/floor.JPG)
 
 <a id="Ongoing"></a>
 #Ongoing projects
