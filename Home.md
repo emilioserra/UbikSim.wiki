@@ -5,6 +5,7 @@
 1. [License](#License)
 1. [Downloading, using and learning UbikSim](#Downloading)
 1. [Manual](#Manual)
+1. [Environments examples](#Environmentsexamples)
 1. [Ongoing projects](#Ongoing)
 1. [Papers](#Papers)
 
@@ -61,6 +62,13 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 #Manual
 
 UbikSim developers' manual is available here: [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/manual)
+
+
+
+<a id="Environmentsexamples"></a>
+# Environments examples
+
+Some environments designed for UbikSim can be found [here](http://ants.dif.um.es/staff/emilioserra/ubiksim/environments/)
 
 <a id="Ongoing"></a>
 #Ongoing projects
