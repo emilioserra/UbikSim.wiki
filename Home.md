@@ -1,5 +1,8 @@
 ![logo](http://ants.dif.um.es/staff/emilioserra/ubiksim/images/logo.jpg)
 
+[![githalytics.com alpha](https://cruel-carlota.pagodabox.com/76b6aabc42a5b05cbb5e2be61559d547 "githalytics.com")](http://githalytics.com/emilioserra/UbikSim)
+
+
 # Content
 1. [Presentation](#Presentation)
 1. [Authors](#Authors)
