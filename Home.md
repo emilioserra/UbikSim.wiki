@@ -1,8 +1,6 @@
-
+![logo](http://ants.dif.um.es/staff/emilioserra/ubiksim/images/logo.jpg)
 
 # Content
-
-![logo](http://ants.dif.um.es/staff/emilioserra/ubiksim/images/logo.jpg)
 1. [Presentation](#Presentation)
 1. [Authors](#Authors)
 1. [Requisites](#Requisites)
@@ -10,8 +8,8 @@
 1. [Downloading, using and learning UbikSim](#Downloading)
 1. [Manual](#Manual)
 1. [Environments examples](#Environmentsexamples)
-1. [Videos](#Videos)
 1. [Figures](#Figures)
+1. [Videos](#Videos)
 1. [Ongoing projects](#Ongoing)
 1. [Papers](#Papers)
 
@@ -77,13 +75,7 @@ UbikSim developers' manual is available here: [link](http://ants.dif.um.es/staff
 Some environments designed for UbikSim can be found [here](http://ants.dif.um.es/staff/emilioserra/ubiksim/environments/)
 
 
-<a id="Videos"></a>
-#Videos
-* UbikSim presentation: The video shows the definition of an AmI environment, an office, by the UbikSim editor. The 3D display is automatically generated from the 2D design which is specified by the user. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.html). You can also download it here:  [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.mp4)
 
-* House: The video shows another environment definition, a house. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/house/house.html)
-
-* First version: The video shows an execution of the first version of UbikSim. The simulation uses 100 floors and 50,000 agents. The number of agents are selected and a couple of displays are shown. Then, a property of an agent is inspected with a chart. Finally, a couple of agents are added to the inspection. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/videoUbik1/index.html)
 
 <a id="Figures"></a>
 #Figures
@@ -104,6 +96,16 @@ Some environments designed for UbikSim can be found [here](http://ants.dif.um.es
 * UbikSim previous version
 ![UbikSim previous version](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/floor.JPG)
 
+
+<a id="Videos"></a>
+#Videos
+* UbikSim presentation: The video shows the definition of an AmI environment, an office, by the UbikSim editor. The 3D display is automatically generated from the 2D design which is specified by the user. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.html). You can also download it here:  [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.mp4)
+
+* House: The video shows another environment definition, a house. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/house/house.html)
+
+* First version: The video shows an execution of the first version of UbikSim. The simulation uses 100 floors and 50,000 agents. The number of agents are selected and a couple of displays are shown. Then, a property of an agent is inspected with a chart. Finally, a couple of agents are added to the inspection. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/videoUbik1/index.html)
+
+
 <a id="Ongoing"></a>
 #Ongoing projects
 
@@ -113,6 +115,8 @@ behaviours in emergencies. See EscapeSim project: [link](https://github.com/gsi-
 * Graphical displays more expressive using jMonkeyEngine
 * Automatic generation of the environment model from 2D maps.
 * Automacic generation of the mesh of navigation and use of pathfinder.
+
+
 
 <a id="Papers"></a>
 #Papers using UbikSim
