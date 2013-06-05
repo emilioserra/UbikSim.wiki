@@ -92,10 +92,16 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 
 
 
-* A project using UbikSimIDE.jar, its javadoc and the presentation "Developing social simulations with UbikSim" can be found in: [link]( http://ants.dif.um.es/staff/emilioserra/ubiksim/UbikSimClass). 
+* A NetBeans and Eclipse project using UbikSimIDE.jar, its javadoc, and the presentation "Developing social simulations with UbikSim" can be found in: [link]( http://ants.dif.um.es/staff/emilioserra/ubiksim/UbikSimClass). 
       * Some possible issues using the project are here: [link](https://github.com/emilioserra/UbikSim/wiki/Some-possible-issues)
 
-* If you want to have the full source code of UbikSimIDE in the project mentioned in the point above, remove the file ./lib/UbikSimIDE.jar and add the src of the IDE available here:[updated src in GitHub](https://github.com/emilioserra/UbikSim/archive/master.zip)
+* If you want to have the full source code of UbikSimIDE, you can:
+   * Download and include in your local folder [third party libraries, environments, configuration files, Eclipse, and NetBeans files] (http://ants.dif.um.es/staff/emilioserra/ubiksim/libAndEnv/UbikSimIDE.zip) 
+   * And combine these files with the [UbikSimIDE src in GitHub](https://github.com/emilioserra/UbikSim/archive/master.zip)
+  *  This produces a NetBeans and Eclipse project with the UbikSimIDE source code.
+
+
+
 
 * If you want to work with UbikSimIDE and include your changes in this repository:
 
