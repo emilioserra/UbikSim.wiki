@@ -1,4 +1,4 @@
-![logo](http://ants.dif.um.es/staff/emilioserra/ubiksim/images/logo.jpg)
+![logo](http://ants.inf.um.es/staff/emilioserra/ubiksim/images/logo.jpg)
 
 
 
@@ -48,29 +48,29 @@ Multi-agent based simulation, MABS, permits modelers to handle different levels 
 #Figures
 
 * Environment editor 1, based on sweet home 3d
-![environment editor 1, based on sweet home 3d](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor0.jpg)
+![environment editor 1, based on sweet home 3d](http://ants.inf.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor0.jpg)
 
 * Environment editor 2, a 2d office
-![environment editor 2, a 2d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor1.jpg)
+![environment editor 2, a 2d office](http://ants.inf.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor1.jpg)
 
 * Environment editor 3, an equivalent 3d office
-![environment editor 3, an equivalent 3d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor2.jpg)
+![environment editor 3, an equivalent 3d office](http://ants.inf.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor2.jpg)
 
 * Another environment editor 2, a 2d office
-![another environment editor 2, a 2d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor3.jpg)
+![another environment editor 2, a 2d office](http://ants.inf.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor3.jpg)
 * Another environment editor 3, an equivalent 3d office
-![another environment editor 3, an equivalent 3d office](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor4.jpg)
+![another environment editor 3, an equivalent 3d office](http://ants.inf.um.es/staff/emilioserra/ubiksim/figuresUbik/ubikEnvironmentEditor4.jpg)
 * UbikSim previous version
-![UbikSim previous version](http://ants.dif.um.es/staff/emilioserra/ubiksim/figuresUbik/floor.JPG)
+![UbikSim previous version](http://ants.inf.um.es/staff/emilioserra/ubiksim/figuresUbik/floor.JPG)
 
 
 <a id="Videos"></a>
 #Videos
-* UbikSim presentation: The video shows the definition of an AmI environment, an office, by the UbikSim editor. The 3D display is automatically generated from the 2D design which is specified by the user. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.html). You can also download it here:  [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.mp4)
+* UbikSim presentation: The video shows the definition of an AmI environment, an office, by the UbikSim editor. The 3D display is automatically generated from the 2D design which is specified by the user. [link](http://ants.inf.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.html). You can also download it here:  [link](http://ants.inf.um.es/staff/emilioserra/ubiksim/videosUbik/officeNew/officeNew.mp4)
 
-* House: The video shows another environment definition, a house. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/house/house.html)
+* House: The video shows another environment definition, a house. [link](http://ants.inf.um.es/staff/emilioserra/ubiksim/videosUbik/house/house.html)
 
-* First version: The video shows an execution of the first version of UbikSim. The simulation uses 100 floors and 50,000 agents. The number of agents are selected and a couple of displays are shown. Then, a property of an agent is inspected with a chart. Finally, a couple of agents are added to the inspection. [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/videosUbik/videoUbik1/index.html)
+* First version: The video shows an execution of the first version of UbikSim. The simulation uses 100 floors and 50,000 agents. The number of agents are selected and a couple of displays are shown. Then, a property of an agent is inspected with a chart. Finally, a couple of agents are added to the inspection. [link](http://ants.inf.um.es/staff/emilioserra/ubiksim/videosUbik/videoUbik1/index.html)
 
 
 <a id="Requisites"></a>
@@ -92,11 +92,11 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 
 
 
-* A NetBeans and Eclipse project using UbikSimIDE.jar, its javadoc, and the presentation "Developing social simulations with UbikSim" can be found in: [link]( http://ants.dif.um.es/staff/emilioserra/ubiksim/UbikSimClass). 
+* A NetBeans and Eclipse project using UbikSimIDE.jar, its javadoc, and the presentation "Developing social simulations with UbikSim" can be found in: [link]( http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass). 
       * Some possible issues using the project are here: [link](https://github.com/emilioserra/UbikSim/wiki/Some-possible-issues)
 
 * If you want to have the full source code of UbikSimIDE, you can:
-   * Download and include in your local folder [third party libraries, environments, configuration files, Eclipse, and NetBeans files] (http://ants.dif.um.es/staff/emilioserra/ubiksim/libAndEnv/UbikSimIDE.zip) 
+   * Download and include in your local folder [third party libraries, environments, configuration files, Eclipse, and NetBeans files] (http://ants.inf.um.es/staff/emilioserra/ubiksim/libAndEnv/UbikSimIDE.zip) 
    * And combine these files with the [UbikSimIDE src in GitHub](https://github.com/emilioserra/UbikSim/archive/master.zip)
   *  This produces a NetBeans and Eclipse project with the UbikSimIDE source code.
 
@@ -107,21 +107,21 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 
     * Install the gitHub plugin
     * Clone the UbikSim repository [link](https://github.com/emilioserra/UbikSim/)
-    * Download and include in your local folder [third party libraries, environments, configuration files and   NetBeans files] (http://ants.dif.um.es/staff/emilioserra/ubiksim/libAndEnv/UbikSimIDE.zip) 
+    * Download and include in your local folder [third party libraries, environments, configuration files and   NetBeans files] (http://ants.inf.um.es/staff/emilioserra/ubiksim/libAndEnv/UbikSimIDE.zip) 
     * Now you can use UbikSim as a NetBeans project (compile it, run it, etc.). Besides, the repository contains a .gitingore file to keep you from committing files which are not the source code.
     * Don’t forget to sync after making commit in your local repository
 
 <a id="Manual"></a>
 #Manual
 
-UbikSim developers' manual is available here: [link](http://ants.dif.um.es/staff/emilioserra/ubiksim/manual)
+UbikSim developers' manual is available here: [link](http://ants.inf.um.es/staff/emilioserra/ubiksim/manual)
 
 
 
 <a id="Environmentsexamples"></a>
 # Environments examples
 
-Some environments designed for UbikSim can be found [here](http://ants.dif.um.es/staff/emilioserra/ubiksim/environments/)
+Some environments designed for UbikSim can be found [here](http://ants.inf.um.es/staff/emilioserra/ubiksim/environments/)
 
 
 
