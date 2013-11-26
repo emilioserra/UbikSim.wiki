@@ -43,8 +43,14 @@ Multi-agent based simulation, MABS, permits modelers to handle different levels 
 * Pablo Campillo, [web](http://webs.um.es/pablocampillo/miwiki/doku.php)
 * Emilio Serrano, [web](http://webs.um.es/emilioserra/miwiki/doku.php)
 
-For credits and references, use this [bibtex](https://github.com/emilioserra/UbikSim/wiki/bibtex)
-
+For credits and references, use this bibtex code:
+```
+@MISC{ubiksimwebsite,
+ title = {{UbikSim} website},
+ author={Bot{\'\i}a, Juan A. and Campillo, Pablo and Campuzano, Francisco and  Serrano, Emilio}, 
+ howpublished = {\url{https://github.com/emilioserra/UbikSim/wiki}} 
+}
+```
 
 
 
