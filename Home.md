@@ -102,7 +102,7 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 
 
 
-* A NetBeans and Eclipse project using UbikSimIDE.jar, its javadoc, and the presentation "Developing social simulations with UbikSim" can be found in: [link]( http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass). 
+* As stated in Manual section, a NetBeans and Eclipse project using UbikSimIDE.jar, its javadoc, and the presentation "Developing social simulations with UbikSim" can be found in: [link]( http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass). 
       * Some possible issues using the project are here: [link](https://github.com/emilioserra/UbikSim/wiki/Some-possible-issues)
 
 * If you want to have the full source code of UbikSimIDE, you can:
@@ -124,9 +124,12 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 <a id="Manual"></a>
 #Manual
 
-UbikSim developers' manual is available here: [link](http://ants.inf.um.es/staff/emilioserra/ubiksim/manual)
+* UbikSim developers' manual is available here: [link](http://ants.inf.um.es/staff/emilioserra/ubiksim/manual)
 
+      * It also contains the document "Manipulación de objetos 3D en el entorno de UbikSim.pdf" (only in Spanish) with typical questions.
 
+* A NetBeans and Eclipse project using UbikSimIDE.jar, its javadoc, and the presentation "Developing social simulations with UbikSim" can be found in: [link]( http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass). 
+      * Some possible issues using the project are here: [link](https://github.com/emilioserra/UbikSim/wiki/Some-possible-issues)
 
 <a id="Environmentsexamples"></a>
 # Environments examples
