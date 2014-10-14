@@ -154,17 +154,23 @@ behaviours in emergencies. See EscapeSim project: [link](https://github.com/gsi-
 <a id="Papers"></a>
 #Papers using UbikSim
 
-If you use UbikSim, some papers that uses this simulator are:
+Some papers that uses Ubiksim are:
 
-
-*  Testing Context-Aware Services based on Smartphones by Agent Based Social Simulation. Journal of Ambient Intelligence and Smart Environments. Pablo Campillo, Emilio Serrano and Juan A. Botía.  (Impact Factor 2012, 1.298, Q2)
+## Journal papers
+* Generation of human computational models with machine learning. Francisco Campuzano, Teresa Garcia-Valverde , Juan A. Botía, Emilio Serrano.  In Information Sciences , 0 (293), pp. 97 - 114, 2015, ISSN: 0020-0255, (Impact Factor 2013, 3.893, Q1).
+* Evaluating social choice techniques into intelligent environments by agent based social simulation. Emilio Serrano, Pablo Moncada, Mercedes Garijo, Carlos A. Iglesias. In: Information Sciences , 2014, ISBN: 0020-0255, 286 (0), pp. 102–124, 2014, ISBN: 0020-0255 (Impact Factor 2013, 3.893, Q1).
+* Towards a Holistic Framework for the Evaluation of Emergency Plans in Indoor Environments. Emilio Serrano, Geovanny Poveda, Mercedes Garijo. In: Sensors, 14 (3), pp. 4513–4535, 2014, ISSN: 1424-8220, (Impact factor 2013, 2.048, Q1).
+* Generation of Human Computational Models with Knowledge Engineering. Francisco Campuzano, Teresa Garcia-Valverde , Emilio Serrano, Juan A. Botía. In: Engineering Applications of Artificial Intelligence, 2014, ISSN: 0952-1976, 5 (0), pp. 259 - 276, 2014, ISSN: 0952-1976 (Impact factor 2013: 1.962, Q1).
+* Testing Context-Aware Services based on Smartphones by Agent Based Social Simulation. Journal of Ambient Intelligence and Smart Environments 5 (2013) 311–330 Pablo Campillo, Emilio Serrano and Juan A. Botía. (Impact Factor 2013, 1.082, Q2).  
+* Validating Ambient Intelligence based Ubiquitous Computing Systems by Means of Artificial Societies. Emilio Serrano and Juan Botia. Information Sciences 222 (0) (2013) 3–24. (Impact Factor 2013, 3.893, Q1). 
 *  A complex event processing approach to perceive the vehicular context. Fernando Terroso Sáenz, Mercedes Valdés-Vela, Francisco Campuzano, Juan A. Botia, Antonio F. Skarmeta-Gómez. Information Fusion, 2012 (in press).
 * Towards socio-chronobiological computational human models. Francisco Campuzano, Emilio Serrano, and Juan A. Botía. Advances in Articial Intelligence-IBERAMIA 2012, pages 392-401. Springer, 2012.
 * Chronobiology applied to the development of human behavior computational models. Francisco Campuzano, Juan A. Botía and Ana Villa. Journal of Ambient Intelligence and Smart Environments. Volume 4, Issue 4, pag. 369-389. January, 2012.
-* Multi-Agent Based Social Simulation Applied to Validation of Location Services. Jesus J. Martínez, Teresa García-Valverde, Francisco Campuzano, Pablo Campillo-Sánchez, Alberto García-Sola, Juan A. Botía.  Ambient Intelligence and Smart Environments, vol. 12. IOS Press, 2012. 
-* Validating Ambient Intelligence based Ubiquitous Computing Systems by Means of Artificial Societies. Emilio Serrano and Juan Botia. Information Sciences 222 (0) (2013) 3–24. (Impact Factor 2011, 2.833, Q1). 
-* An Approach for Representing Sensor Data to Validate Alerts in Ambient Assisted Living. Andrés Muñoz, Emilio Serrano, Ana Villa, Mercedes Valdés, and Juan Antonio Botía, Sensors. 12(5):6282–6306, 2012. (Impact factor 2011, 1.739, Q1).
-* Combining the real world with simulations for a robust testing of Ambient Intelligence services. Mayte García-Valverde, Emilio Serrano, and Juan Botia. Artificial Intelligence Review Journal. (Impact Factor 2011, 1.213, Q2). 
-* Simulation of Human Behaviours for the Validation of Ambient Intelligence Services: a Methodological Approach. Mayte García-Valverde, Francisco Campuzano, Emilio Serrano, Ana Villa and Juan Botia. Journal of Ambient Intelligence and Smart Environments. Volume 4, Number 3 / 2012  (Impact Factor 2012, 1.298, Q2)
-* Flexible Simulation of Ubiquitous Computing Environments. Francisco Campuzano, Teresa García-Valverde, Alberto García-Sola, Juan A. Botía. Advances in Intelligent and Soft Computing, vol. 92, pp 189-196. Springer, 2011.
+* An Approach for Representing Sensor Data to Validate Alerts in Ambient Assisted Living. Andrés Muñoz, Emilio Serrano, Ana Villa, Mercedes Valdés, and Juan Antonio Botía, Sensors. 12(5):6282–6306, 2012. (Impact factor 2012, 1.953, Q1).  
+* Combining the real world with simulations for a robust testing of Ambient Intelligence services. Mayte García-Valverde, Emilio Serrano, and Juan Botia. Artificial Intelligence Review Journal. (Impact Factor 2012, 1.565, Q2).  
+* Simulation of Human Behaviours for the Validation of Ambient Intelligence Services: a Methodological Approach. Mayte García-Valverde, Francisco Campuzano, Emilio Serrano, Ana Villa and Juan Botia. Journal of Ambient Intelligence and Smart Environments. Volume 4, Number 3 / 2012 (Impact Factor 2012, 1.298, Q2).  
 * Ubik: a multi-agent based simulator for ubiquitous computing applications. Emilio Serrano, Juan A. Botia, and Jose M. Cadenas. Journal of Physical Agents, 3(2), 2009. 
+
+## Other papers
+* Flexible Simulation of Ubiquitous Computing Environments. Francisco Campuzano, Teresa García-Valverde, Alberto García-Sola, Juan A. Botía. Advances in Intelligent and Soft Computing, vol. 92, pp 189-196. Springer, 2011.
+* Multi-Agent Based Social Simulation Applied to Validation of Location Services. Jesus J. Martínez, Teresa García-Valverde, Francisco Campuzano, Pablo Campillo-Sánchez, Alberto García-Sola, Juan A. Botía.  Ambient Intelligence and Smart Environments, vol. 12. IOS Press, 2012. 
