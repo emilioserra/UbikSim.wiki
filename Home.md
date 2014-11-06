@@ -1,4 +1,4 @@
-![logo](http://ants.inf.um.es/staff/emilioserra/ubiksim/images/logo.jpg)
+![logo](http://ants.inf.um.es/staff/emilioserra/ubiksim/images/logov2.jpg)
 
 
 
