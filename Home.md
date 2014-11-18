@@ -9,7 +9,7 @@
 1. [Videos](#Videos)
 1. [Requisites](#Requisites)
 1. [License](#License)
-1. [Downloading, using and learning UbikSim](#Downloading)
+1. [Downloading and installing UbikSim](#Downloading)
 1. [Related projects](#Related)
 1. [Papers](#Papers)
 
@@ -101,11 +101,12 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 
 
 <a id="Downloading"></a>
-#Downloading, using and learning UbikSim
+#Downloading and installing UbikSim
 
 * Install the [Java Runtime Environment](https://www.java.com/es/download/), [Apache ant](http://ant.apache.org/) and [Java 3D](http://www.oracle.com/technetwork/java/javase/tech/index-jsp-138252.html).
 * Download and uncompress the current [github UbikSim code](https://github.com/emilioserra/UbikSim/archive/master.zip)
      * The folder is both a NetBeans and Eclipse project, so you can import UbikSim in your favorite IDE to use it or extend it.
+     * A [manual](https://github.com/emilioserra/UbikSim/blob/master/manual.pdf) for developers is included.
 * Go to the UbikSim folder and click on ``run.bat`` or open a new console and input ``ant run``. The presentation  GUI should show up. See the manual for further details.
 
 ![logo](http://ants.inf.um.es/staff/emilioserra/ubiksim/images/UbikSim2.png)
@@ -113,7 +114,7 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 
 Further information:
 * Some possible issues using the project are here: [link](https://github.com/emilioserra/UbikSim/wiki/Some-possible-issues)
-* A full UbikSim project and the presentation "Developing social simulations with UbikSim"  are also available [here](http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass/), but they are not updated to the new UbikSim 2.0, so the manual included in the UbikSim distribution is recommended.
+* A full UbikSim project and the presentation "Developing social simulations with UbikSim"  are also available [here](http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass/), but they are not updated to the new UbikSim 2.0, so the [manual](https://github.com/emilioserra/UbikSim/blob/master/manual.pdf) included in the UbikSim distribution is recommended.
 * The document "manipulación de objetos 3D en UbikSim" is also [available](http://ants.inf.um.es/staff/emilioserra/ubiksim/manual/Manipulaci%f3n%20de%20objetos%203D%20en%20el%20entorno%20de%20UbikSim.pdf) (only in Spanish) to teach how to manipulate objects in UbikSim.
 
 
