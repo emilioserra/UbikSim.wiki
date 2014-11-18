@@ -126,10 +126,10 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 <a id="Related"></a>
 #Related projects
 * UbikEditor, editor for UbikSim scenarios:  [link](https://github.com/emilioserra/UbikEditor)
-behaviours in emergencies. See EscapeSim project: [link](https://github.com/gsi-upm/EscapeSim)
-* UbikSim to evaluate evacuation strategies: model of fire, model of building with several floors, human 
-behaviours in emergencies. See EscapeSim project: [link](https://github.com/gsi-upm/EscapeSim)
-* VoteSim, UbikSim library to evaluate social choice theory in intelligent environments [link](https://github.com/gsi-upm/VoteSim/wiki)
+* EscapeSim. Beyond the emergency drills: [link](https://github.com/gsi-upm/EscapeSim), [brochure](http://www.upm.es/observatorio/vi/gestor_general/recuperar_archivo.jsp?idf=220&tipo=2)
+* VoteSim.  Maximize your clients’ social welfare: [link](https://github.com/gsi-upm/VoteSim/wiki),  [brochure](http://www.upm.es/observatorio/vi/gestor_general/recuperar_archivo.jsp?idf=227&tipo=2)
+
+
 
 
 
