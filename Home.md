@@ -29,7 +29,26 @@ Multi-agent based simulation, MABS, permits modelers to handle different levels 
 * Pablo Campillo, Universidad de Murcia, [web](http://webs.um.es/pablocampillo/miwiki/doku.php)
 * Emilio Serrano, Universidad Politécnica de Madrid, [web](http://emilioserra.hostei.com/)
 
-For credits and references, use this bibtex code:
+![logo](http://ants.inf.um.es/staff/emilioserra/ubiksim/images/logoUMU.jpg)
+![logo](http://ants.inf.um.es/staff/emilioserra/ubiksim/images/logoGSI.jpg)
+
+For credits and references, use this recommended paper bibtex code:
+```
+@article{Serrano20133,
+title = "Validating ambient intelligence based ubiquitous computing systems by means of artificial societies ",
+journal = "Information Sciences ",
+volume = "222",
+number = "0",
+pages = "3 - 24",
+year = "2013",
+note = "Including Special Section on New Trends in Ambient Intelligence and Bio-inspired Systems ",
+issn = "0020-0255",
+doi = "http://dx.doi.org/10.1016/j.ins.2010.11.012",
+url = "http://www.sciencedirect.com/science/article/pii/S0020025510005578",
+author = "Emilio Serrano and Juan Botia",
+}
+```
+or the website reference:
 ```
 @MISC{ubiksimwebsite,
  title = {{UbikSim} website},
@@ -37,8 +56,6 @@ For credits and references, use this bibtex code:
  howpublished = {\url{https://github.com/emilioserra/UbikSim/wiki}} 
 }
 ```
-
-
 
 <a id="Figures"></a>
 #Figures
