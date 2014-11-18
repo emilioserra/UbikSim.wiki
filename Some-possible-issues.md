@@ -1,4 +1,4 @@
-# Some possible issues… when using this UbikSimClass Project
+# Some possible issues… when using this UbikSim
 * JDK 6 (or superior) and Java 3D is necessary. 
       * We know that installing Java 3D is tough. But don’t use UbikSim without making sure that Java 3D works. 
       * Some simple classes using Java3D are available online.
