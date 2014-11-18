@@ -11,8 +11,7 @@
 1. [License](#License)
 1. [Downloading, using and learning UbikSim](#Downloading)
 1. [Manual](#Manual)
-1. [Environments examples](#Environmentsexamples)
-1. [Ongoing projects](#Ongoing)
+1. [Related projects](#Related)
 1. [Papers](#Papers)
 
 <a id="Presentation"></a>
@@ -119,23 +118,18 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 * A NetBeans and Eclipse project using UbikSimIDE.jar, its javadoc, and the presentation "Developing social simulations with UbikSim" can be found in: [link]( http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass). 
       * Some possible issues using the project are here: [link](https://github.com/emilioserra/UbikSim/wiki/Some-possible-issues)
 
-<a id="Environmentsexamples"></a>
-# Environments examples
-
-Some environments designed for UbikSim can be found [here](http://ants.inf.um.es/staff/emilioserra/ubiksim/environments/)
 
 
 
 
-<a id="Ongoing"></a>
-#Ongoing projects
 
+<a id="Related"></a>
+#Related projects
+* UbikEditor, editor for UbikSim scenarios:  [link](https://github.com/emilioserra/UbikEditor)
+behaviours in emergencies. See EscapeSim project: [link](https://github.com/gsi-upm/EscapeSim)
 * UbikSim to evaluate evacuation strategies: model of fire, model of building with several floors, human 
 behaviours in emergencies. See EscapeSim project: [link](https://github.com/gsi-upm/EscapeSim)
 * VoteSim, UbikSim library to evaluate social choice theory in intelligent environments [link](https://github.com/gsi-upm/VoteSim/wiki)
-* Graphical displays more expressive using jMonkeyEngine
-* Automatic generation of the environment model from 2D maps.
-* Automacic generation of the mesh of navigation and use of pathfinder.
 
 
 
