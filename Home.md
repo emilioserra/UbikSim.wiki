@@ -88,10 +88,16 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 
 * Install the [Java Runtime Environment](https://www.java.com/es/download/), [Apache ant](http://ant.apache.org/) and [Java 3D](http://www.oracle.com/technetwork/java/javase/tech/index-jsp-138252.html).
 * Download and uncompress the current [github UbikSim code](https://github.com/emilioserra/UbikSim/archive/master.zip)
-* Go to the UbikSim folder and click on ``run.bat`` or open a new console and input ``ant run``.
-* The folder is both a NetBeans and Eclipse project, so you can import UbikSim in your favorite IDE to use it or extend it.
-      * Some possible issues using the project are here: [link](https://github.com/emilioserra/UbikSim/wiki/Some-possible-issues)
-      * A full UbikSim project and the presentation "Developing social simulations with UbikSim"  are also available [here](http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass/), but they are not updated to the new UbikSim 2.0, so the manual included in the UbikSim distribution is recommended.
+     * The folder is both a NetBeans and Eclipse project, so you can import UbikSim in your favorite IDE to use it or extend it.
+* Go to the UbikSim folder and click on ``run.bat`` or open a new console and input ``ant run``. The presentation  GUI should show up. See the manual for further details.
+
+![logo](http://ants.inf.um.es/staff/emilioserra/ubiksim/images/UbikSim2.png)
+
+
+Further information:
+* Some possible issues using the project are here: [link](https://github.com/emilioserra/UbikSim/wiki/Some-possible-issues)
+* A full UbikSim project and the presentation "Developing social simulations with UbikSim"  are also available [here](http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass/), but they are not updated to the new UbikSim 2.0, so the manual included in the UbikSim distribution is recommended.
+* The document "manipulación de objetos 3D en UbikSim" is also [available](http://ants.inf.um.es/staff/emilioserra/ubiksim/manual/Manipulaci%f3n%20de%20objetos%203D%20en%20el%20entorno%20de%20UbikSim.pdf) (only in Spanish) to teach how to manipulate objects in UbikSim.
 
 
 
