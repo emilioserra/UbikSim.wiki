@@ -91,10 +91,8 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 * Download and uncompress the current [github UbikSim code](https://github.com/emilioserra/UbikSim/archive/master.zip)
 * Go to the UbikSim folder and click on ``run.bat`` or open a new console and input ``ant run``.
 * The folder is both a NetBeans and Eclipse project, so you can import UbikSim in your favorite IDE to use it or extend it.
-
 * Some possible issues using the project are here: [link](https://github.com/emilioserra/UbikSim/wiki/Some-possible-issues)
-
-* A full UbikSim project with slides from a UbikSim class are also available here [link](http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass/), but they are not updated to the new UbikSim 2.0, so the manual is recommended.
+      * A full UbikSim project and slides from a UbikSim class are also available [here](http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass/), but they are not updated to the new UbikSim 2.0, so the manual included in the UbikSim distribution is recommended.
 
 
 
