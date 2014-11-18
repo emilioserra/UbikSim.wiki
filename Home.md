@@ -87,26 +87,16 @@ UbikSimIDE is free software: you can redistribute it and/or modify it under the 
 <a id="Downloading"></a>
 #Downloading, using and learning UbikSim
 
+* Install the [Java Runtime Environment](https://www.java.com/es/download/), [Apache ant](http://ant.apache.org/) and [Java 3D](http://www.oracle.com/technetwork/java/javase/tech/index-jsp-138252.html).
+* Download and uncompress the current [github UbikSim code](https://github.com/emilioserra/UbikSim/archive/master.zip)
+* Go to the UbikSim folder and click on ``run.bat`` or open a new console and input ``ant run``.
+* The folder is both a NetBeans and Eclipse project, so you can import UbikSim in your favorite IDE to use it or extend it.
+
+* Some possible issues using the project are here: [link](https://github.com/emilioserra/UbikSim/wiki/Some-possible-issues)
+
+* A full UbikSim project with slides from a UbikSim class are also available here [link](http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass/), but they are not updated to the new UbikSim 2.0, so the manual is recommended.
 
 
-* As stated in Manual section, a NetBeans and Eclipse project using UbikSimIDE.jar, its javadoc, and the presentation "Developing social simulations with UbikSim" can be found in: [link]( http://ants.inf.um.es/staff/emilioserra/ubiksim/UbikSimClass). 
-      * Some possible issues using the project are here: [link](https://github.com/emilioserra/UbikSim/wiki/Some-possible-issues)
-
-* If you want to have the full source code of UbikSimIDE, you can:
-   * Download and include in your local folder [third party libraries, environments, configuration files, Eclipse, and NetBeans files] (http://ants.inf.um.es/staff/emilioserra/ubiksim/libAndEnv/UbikSimIDE.zip) 
-   * And combine these files with the [UbikSimIDE src in GitHub](https://github.com/emilioserra/UbikSim/archive/master.zip)
-  *  This produces a NetBeans and Eclipse project with the UbikSimIDE source code.
-
-
-
-
-* If you want to work with UbikSimIDE and include your changes in this repository:
-
-    * Install the gitHub plugin
-    * Clone the UbikSim repository [link](https://github.com/emilioserra/UbikSim/)
-    * Download and include in your local folder [third party libraries, environments, configuration files and   NetBeans files] (http://ants.inf.um.es/staff/emilioserra/ubiksim/libAndEnv/UbikSimIDE.zip) 
-    * Now you can use UbikSim as a NetBeans project (compile it, run it, etc.). Besides, the repository contains a .gitingore file to keep you from committing files which are not the source code.
-    * Don’t forget to sync after making commit in your local repository
 
 <a id="Manual"></a>
 #Manual
