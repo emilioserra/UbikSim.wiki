@@ -1,5 +1,5 @@
 ![logo](http://ants.inf.um.es/staff/emilioserra/ubiksim/images/logov2.jpg)
-
+UbikSim 2.0
 Ambient Intelligence development driven by agent-based social simulation 
 
 
