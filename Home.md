@@ -2,6 +2,7 @@
 
 
 UbikSim 2.0
+
 Ambient Intelligence development driven by agent-based social simulation 
 
 
