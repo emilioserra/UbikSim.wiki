@@ -1,5 +1,7 @@
 ![logo](http://ants.inf.um.es/staff/emilioserra/ubiksim/images/logov2.jpg)
 
+Ambient Intelligence development driven by agent-based social simulation 
+
 
 
 # Content
