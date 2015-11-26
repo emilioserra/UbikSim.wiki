@@ -34,8 +34,7 @@ Multi-agent based simulation, MABS, permits modelers to handle different levels 
 * Francisco Campuzano, Universidad de Murcia 
 * Emilio Serrano, Universidad Politécnica de Madrid, [web](http://emilioserra.com)
 
-![logo](http://ants.inf.um.es/staff/emilioserra/ubiksim/images/logoUMU.jpg)
-![logo](http://ants.inf.um.es/staff/emilioserra/ubiksim/images/logoGSI.jpg)
+
 
 For credits and references, use this recommended paper bibtex code:
 ```
