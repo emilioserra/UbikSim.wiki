@@ -10,6 +10,7 @@ Ambient Intelligence development driven by agent-based social simulation
 # Content
 1. [Presentation](#Presentation)
 1. [Authors](#Authors)
+1. [Acknowledgments] (#Acknowledgments)
 1. [Figures](#Figures)
 1. [Videos](#Videos)
 1. [Requisites](#Requisites)
@@ -60,6 +61,11 @@ or the website reference:
  howpublished = {\url{https://github.com/emilioserra/UbikSim/wiki}} 
 }
 ```
+
+<a id="Acknowledgments"></a>
+#Acknowledgments
+
+This work is partially supported by the Spanish Ministry of Science and Innovation in the scope of the Research Project “Fundamentos para el desarrollo de servicios y aplicaciones AAL” (TIN2011-28335-C02-02)
 
 <a id="Figures"></a>
 #Figures
