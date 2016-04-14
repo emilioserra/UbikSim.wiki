@@ -65,7 +65,7 @@ or the website reference:
 <a id="Acknowledgments"></a>
 #Acknowledgments
 
-This work is partially supported by the Spanish Ministry of Science and Innovation in the scope of the Research Project “Fundamentos para el desarrollo de servicios y aplicaciones AAL” (TIN2011-28335-C02-02)
+This work is partially supported by the Spanish Ministry of Science and Innovation in the scope of the Research Project “Fundamentos para el desarrollo de servicios y aplicaciones AAL” (TIN2011-28335-C02-02) and by the "Instituto de Fomento de la Región de Murcia" in the scope of the Research Project 2009.03.ID+I.0064.
 
 <a id="Figures"></a>
 #Figures
