@@ -33,7 +33,7 @@ Multi-agent based simulation, MABS, permits modelers to handle different levels 
 * Coordinator: Juan A. Botía, Universidad de Murcia, [web](http://webs.um.es/juanbot/miwiki/doku.php)
 * Pablo Campillo, Universidad de Murcia, [web](http://webs.um.es/pablocampillo/miwiki/doku.php)
 * Francisco Campuzano, Universidad de Murcia 
-* Emilio Serrano, Universidad Politécnica de Madrid, [web](http://emilioserra.com)
+* Emilio Serrano, Universidad Politécnica de Madrid, [web](http://emilioserra.es)
 
 
 
